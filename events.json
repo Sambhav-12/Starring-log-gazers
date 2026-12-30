@@ -1,0 +1,23 @@
+[
+  {
+    "name": "fastapi",
+    "owner": "tiangolo",
+    "url": "https://github.com/tiangolo/fastapi",
+    "description": "A modern, fast web framework for building APIs with Python.",
+    "starred_at": "2024-03-18"
+  },
+  {
+    "name": "docs",
+    "owner": "gethomepage",
+    "url": "https://github.com/gethomepage/homepage",
+    "description": "A highly customizable homepage for your services and bookmarks.",
+    "starred_at": "2024-02-06"
+  },
+  {
+    "name": "ripgrep",
+    "owner": "BurntSushi",
+    "url": "https://github.com/BurntSushi/ripgrep",
+    "description": "A line-oriented search tool that recursively searches your current directory.",
+    "starred_at": "2024-01-12"
+  }
+]
